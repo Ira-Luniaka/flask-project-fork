@@ -13,3 +13,7 @@ def index():
 
 if __name__ == '__main__':
     app.run(debug=True)
+@app.route('/register')
+def register():
+    return render_template('register.html')
+#Було додано технічний коментар
