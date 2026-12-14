@@ -8,6 +8,7 @@ app.config['DATABASE'] = 'app.db'
 
 
 def get_db():
+    # Відкриває одне з'єднання з SQLite на запит і зберігає його в контексті g
     if 'db' not in g:
         g.db = sqlite3.connect(app.config['DATABASE'])
         g.db.row_factory = sqlite3.Row
