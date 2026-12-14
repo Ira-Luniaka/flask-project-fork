@@ -17,6 +17,7 @@ def get_db():
 
 @app.teardown_appcontext
 def close_db(error):
+    # Закриває активне з'єднання з БД після завершення контексту запиту
     db = g.pop('db', None)
     if db is not None:
         db.close()
